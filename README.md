@@ -2,7 +2,7 @@
 
 ### Engineering Leadership | AI-Driven Software Development | Hands-on Engineering
 
-Engineering leader with 17 years of experience in software quality and engineering, including 6 years of team leadership.
+Engineering leader with 8 years of people leadership and nearly 20 years across quality engineering, support, DevOps and software delivery.
 
 My focus is on building effective engineering teams, improving software delivery, and exploring how AI and agentic development workflows can transform the way software is built.
 
